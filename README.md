@@ -45,7 +45,7 @@ quiz-app/
 ## ⚙️ Installation & Setup
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/quiz-app.git
+git clone https://github.com/Jagannath-Roy/Quiz-App.git
 cd quiz-app
 ```
 
